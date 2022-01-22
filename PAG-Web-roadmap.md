@@ -1,25 +1,25 @@
 This document describes the upcoming milestones of the PAG web project.
 
-| Milestone                                         | Goals | Status | Expected Version |
-| ------------------------------------------------- | ----- | ------ | ---------------- |
-| Support Chrome 68+                                | 0/1   | 🌟      | 0.0.2            |
-| Create from canvas element                        | 0/1   | 🌟      | 0.0.2            |
-| Font register                                     | 0/1   | 🚀      | 0.0.3            |
-| Audio Module                                      | 0/1   | 🚀      | 0.0.3            |
-| [Inject externally video decoder](#video-decoder) | 0/2   | 📎      | -                |
-| [C++ API Binding](#binding)                       | 1/6   | 🚀      | -                |
-| pag-vue composition                               | 0/1   | 📎      | -                |
-| pag-react composition                             | 0/1   | 📎      | -                |
-| [Wechat mini program](#miniProgram)               | 0/4   | 🚀      | -                |
+| Milestone                       | Goals | Status | Expected Version |
+| ------------------------------- | ----- | ------ | ---------------- |
+| Support Chrome 68+              | 1/1   | 🌟      | 0.0.2            |
+| Create from canvas element      | 1/1   | 🌟      | 0.0.2            |
+| Font register                   | 0/1   | 🚀      | 0.0.3            |
+| Audio Module                    | 0/1   | 🚀      | 0.0.3            |
+| Inject externally video decoder | 0/2   | 📎      | -                |
+| C++ API Binding                 | 1/6   | 🚀      | -                |
+| pag-vue composition             | 0/1   | 📎      | -                |
+| pag-react composition           | 0/1   | 📎      | -                |
+| Wechat mini program             | 0/4   | 🚀      | -                |
 
-## <span id="video-decoder">Inject externally video decoder</span>
+## Inject externally video decoder
 
 | Goal                     | Status | Expected Version |
 | ------------------------ | ------ | ---------------- |
 | Inject video decoder API | 📎      | -                |
 | Video decoder plugin     | 📎      | -                |
 
-## <span id="binding">C++ API Binding</span>
+## C++ API Binding
 
 | Goal           | Status | Expected Version |
 | -------------- | ------ | ---------------- |
@@ -30,7 +30,7 @@ This document describes the upcoming milestones of the PAG web project.
 | PAGImage       | 📎      | -                |
 | PAGSurface     | 📎      | -                |
 
-## <span id="miniProgram">Wechat mini program</span>
+## Wechat mini program
 
 | Goal              | Status | Expected Version |
 | ----------------- | ------ | ---------------- |
