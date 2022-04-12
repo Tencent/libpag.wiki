@@ -7,7 +7,7 @@ This document describes the upcoming milestones of the PAG web project.
 | Font register                   | 1/1   | 🌟      | 0.0.3            |
 | Audio Module                    | 1/1   | 🌟      | 0.0.3            |
 | Inject externally video decoder | 0/2   | 📎      | -                |
-| C++ API Binding                 | 3/6   | 🚀      | 0.0.6            |
+| C++ API Binding                 | 6/6   | 🚀      | 0.1.0            |
 | pag-vue composition             | 0/1   | 📎      | -                |
 | pag-react composition           | 0/1   | 📎      | -                |
 | Wechat mini program             | 0/4   | 🚀      | -                |
@@ -26,12 +26,12 @@ This document describes the upcoming milestones of the PAG web project.
 | PAGPlayer      | 🌟      | 0.0.1            |
 | PAGLayer       | 🌟      | 0.0.2            |
 | PAGComposition | 🌟      | 0.0.3            |
-| PAGFile        | 🚀      | 0.0.6            |
-| PAGImage       | 🚀      | 0.0.6            |
-| PAGSurface     | 🚀      | 0.0.6            |
-| PAGImageLayer  | 🚀      | 0.0.6            |
-| PAGSolidLayer  | 🚀      | 0.0.6            |
-| PAGTextLayer   | 🚀      | 0.0.6            |
+| PAGFile        | 🌟      | 0.0.6            |
+| PAGImage       | 🌟      | 0.0.6            |
+| PAGSurface     | 🌟      | 0.0.6            |
+| PAGImageLayer  | 🌟      | 0.0.6            |
+| PAGSolidLayer  | 🌟      | 0.0.6            |
+| PAGTextLayer   | 🌟      | 0.0.6            |
 
 ## Wechat mini program
 
