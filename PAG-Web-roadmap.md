@@ -6,8 +6,8 @@ This document describes the upcoming milestones of the PAG web project.
 | Create from canvas element      | 1/1   | 🌟      | 0.0.2            |
 | Font register                   | 1/1   | 🌟      | 0.0.3            |
 | Audio Module                    | 1/1   | 🌟      | 0.0.3            |
-| Inject externally video decoder | 0/2   | 📎      | -                |
-| C++ API Binding                 | 6/6   | 🚀      | 0.1.0            |
+| Inject externally video decoder | 2/2   | 🌟      | 0.1.7            |
+| C++ API Binding                 | 6/6   | 🌟      | 0.1.0            |
 | pag-vue composition             | 0/1   | 📎      | -                |
 | pag-react composition           | 0/1   | 📎      | -                |
 | Wechat mini program             | 0/4   | 🚀      | -                |
@@ -16,8 +16,8 @@ This document describes the upcoming milestones of the PAG web project.
 
 | Goal                     | Status | Expected Version |
 | ------------------------ | ------ | ---------------- |
-| Inject video decoder API | 📎      | -                |
-| Video decoder plugin     | 📎      | -                |
+| Inject video decoder API | 🌟      | 0.1.7            |
+| Video decoder plugin     | 🌟      | 0.1.7            |
 
 ## C++ API Binding
 
