@@ -37,8 +37,8 @@ This document describes the upcoming milestones of the PAG web project.
 
 | Goal              | Status | Expected Version |
 | ----------------- | ------ | ---------------- |
-| Image decoder     | 🚀      | -                |
-| Video decoder     | 🚀      | -                |
-| Fit Android WebGL | 🚀      | -                |
-| Fit iOS WebGL     | 🚀      | -                |
-| Build             | 📎      | -                |
+| Image decoder     | 🌟      | -                |
+| Video decoder     | 🌟      | -                |
+| Fit Android WebGL | 🌟      | -                |
+| Fit iOS WebGL     | 🌟      | -                |
+| Build             | 🚀      | -                |
