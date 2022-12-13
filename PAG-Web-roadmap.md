@@ -10,7 +10,7 @@ This document describes the upcoming milestones of the PAG web project.
 | C++ API Binding                 | 6/6   | 🌟      | 0.1.0            |
 | pag-vue composition             | 0/1   | 📎      | -                |
 | pag-react composition           | 0/1   | 📎      | -                |
-| Wechat mini program             | 0/4   | 🚀      | -                |
+| Wechat mini program             | 5/5   | 🚀      | 4.1.29           |
 
 ## Inject externally video decoder
 
@@ -37,8 +37,8 @@ This document describes the upcoming milestones of the PAG web project.
 
 | Goal              | Status | Expected Version |
 | ----------------- | ------ | ---------------- |
-| Image decoder     | 🌟      | -                |
-| Video decoder     | 🌟      | -                |
-| Fit Android WebGL | 🌟      | -                |
-| Fit iOS WebGL     | 🌟      | -                |
-| Build             | 🚀      | -                |
+| Image decoder     | 🌟      | 4.1.29          |
+| Video decoder     | 🌟      | 4.1.29          |
+| Fit Android WebGL | 🌟      | 4.1.29          |
+| Fit iOS WebGL     | 🌟      | 4.1.29          |
+| Build             | 🌟      | 4.1.29          |
