@@ -32,7 +32,7 @@
 
 
 
-[Home]:首页
+[Home]:Home
 
 [mobile-guide]: 移动端接入指南
 [desktop-guide]: 桌面端接入指南
