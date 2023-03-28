@@ -1,11 +1,11 @@
-<font size=8 >[首页](Home)</font>
+<font size=18 >[首页](Home)</font>
 
 ## SDK快速接入
 
-* <font size=6 >[移动端接入指南][mobile-guide]</font>
-* <font size=6 >[桌面端接入指南][desktop-guide]</font>
-* <font size=6 >[Web 端接入指南][web-guide]</font>
-* <font size=6 >[小程序端接入指南][miniprogram-guide]</font>
+* <font size=16 >[移动端接入指南][mobile-guide]</font>
+* <font size=16 >[桌面端接入指南][desktop-guide]</font>
+* <font size=16 >[Web 端接入指南][web-guide]</font>
+* <font size=16 >[小程序端接入指南][miniprogram-guide]</font>
 
 ## 使用进阶
 * ### Web
