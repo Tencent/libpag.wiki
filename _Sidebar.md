@@ -1,11 +1,11 @@
-## [首页](Home)
+<font size=6 >[首页](Home)</font>
 
 ## SDK快速接入
 
-* #### [移动端接入指南][mobile-guide]
-* #### [桌面端接入指南][desktop-guide]
-* #### [Web 端接入指南][miniprogram-guide]
-* #### [小程序端接入指南][miniprogram-guide]
+* <font size=4 >[移动端接入指南][mobile-guide]</font>
+* <font size=4 >[桌面端接入指南][desktop-guide]</font>
+* <font size=4 >[Web 端接入指南][web-guide]</font>
+* <font size=4 >[小程序端接入指南][miniprogram-guide]</font>
 
 ## 使用进阶
 * ### Web
@@ -36,7 +36,7 @@
 
 [mobile-guide]: 移动端接入指南
 [desktop-guide]: 桌面端接入指南
-[miniprogram-guide]: Web端接入指南
+[web-guide]: Web端接入指南
 [miniprogram-guide]: 小程序端接入指南
 
 [platform-features]: 平台特性
