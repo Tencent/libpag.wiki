@@ -1,36 +1,34 @@
-[首页](Home)
+## [首页](Home)
 
 ## SDK快速接入
 
-* [移动端接入指南][mobile-guide]
-* [桌面端接入指南][desktop-guide]
-* [Web端接入指南][miniprogram-guide]
-* [小程序端接入指南][miniprogram-guide]
+* #### [移动端接入指南][mobile-guide]
+* #### [桌面端接入指南][desktop-guide]
+* #### [Web 端接入指南][miniprogram-guide]
+* #### [小程序端接入指南][miniprogram-guide]
 
 ## 使用进阶
-* Web
-    * [平台特性][platform-features]
-    * [安装][install]
-    * [加载 PAG 文件][load-pagfile]
-    * [播放动效][web-play]
-    * [兼容性问题][web-compatibility]
-    * [自适应][web-adaptive]
+* ### Web
+    * #### [平台特性][platform-features]
+    * #### [安装][install]
+    * #### [加载 PAG 文件][load-pagfile]
+    * #### [播放动效][web-play]
+    * #### [兼容性问题][web-compatibility]
+    * #### [自适应][web-adaptive]
 
 ## API 参考
-* [iOS API 文档][ios-api]
-* [Android API 文档][android-api]
-* [Web API 文档][web-api]
+* #### [iOS API 文档][ios-api]
+* #### [Android API 文档][android-api]
+* #### [Web API 文档][web-api]
 
 ## 文件格式
-* [PAG 文件格式规范][pag-spec]
+* #### [PAG 文件格式规范][pag-spec]
 
 ## 素材迁移
-* [Lottie 迁移指南][lottie-migration]
-* [素材迁移说明][animation-convertor]
-* [PAG SDK 迁移指南][SDK-migration]
+* #### [Lottie 迁移指南][lottie-migration]
+* #### [素材迁移说明][animation-convertor]
+* #### [PAG SDK 迁移指南][SDK-migration]
 
-## 视频分享
-* [线上答疑][pag-qa]
 
 
 
@@ -57,5 +55,3 @@
 [lottie-migration]:Lottie迁移指南
 [animation-convertor]:素材迁移说明
 [SDK-migration]:PAG_SDK_迁移指南
-
-[pag-qa]:https://pag.art/docs/qa.html
