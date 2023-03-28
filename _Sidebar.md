@@ -46,13 +46,14 @@
 [web-compatibility]:兼容性问题
 [web-adaptive]:自适应
 
-[ios-api]:iOS_API_文档
-[android-api]:Android_API_文档
-[web-api]:Web_API_文档
-[pag-spec]: PAG文件格式规范
+[ios-api]:https://pag.art/docs/apis-ios.html
+[android-api]:https://pag.art/docs/apis-android.html
+[web-api]:https://pag.art/docs/apis-web.html
+
+[pag-spec]: https://pag.art/docs/pag-spec.html
 
 [lottie-migration]:Lottie迁移指南
 [animation-convertor]:素材迁移说明
 [SDK-migration]:PAG_SDK_迁移指南
 
-[pag-qa]:线上答疑
+[pag-qa]:https://pag.art/docs/qa.html
