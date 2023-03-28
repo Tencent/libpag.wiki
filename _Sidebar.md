@@ -1,3 +1,4 @@
+[首页](Home)
 
 ## SDK快速接入
 
@@ -33,6 +34,7 @@
 
 
 
+[Home]:Home
 
 [mobile-guide]: 移动端接入指南
 [desktop-guide]: 桌面端接入指南
