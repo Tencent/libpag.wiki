@@ -63,7 +63,7 @@ PAG 方案目前已经接入了腾讯系 40 余款应用，包括微信，手机
 
 由于大部分平台没有统一的上层业务框架，目前我们暂时只为 iOS, Android 和 Web 平台定期发布预编译的二进制库，其他平台的库需要通过
 源码根据自己的实际需求调整参数进行编译。移动端最新的release库可以在 [这里](https://github.com/Tencent/libpag/releases)
-下载。 详细的 SDK接入文档可以参考 [SDK 接入](https://github.com/Tencent/libpag/wiki/%E7%A7%BB%E5%8A%A8%E7%AB%AF%E6%8E%A5%E5%85%A5%E6%8C%87%E5%8D%97) 。Web 平台的接入文档可以参考 [Web SDK
+下载。 详细的 SDK接入文档可以参考 [SDK 接入](https://pag.art/docs/sdk.html) 。Web 平台的接入文档可以参考 [Web SDK
 接入](https://github.com/Tencent/libpag/blob/main/web/README.md)
 
 ### iOS 端接入
@@ -141,7 +141,7 @@ dependencies {
   });
 </script>
 ```
-Web 端更多接入方式请参考：[Web端接入指南](https://github.com/Tencent/libpag/wiki/Web%E7%AB%AF%E6%8E%A5%E5%85%A5%E6%8C%87%E5%8D%97)
+Web 端更多接入方式请参考：[Web端接入指南](https://pag.art/docs/sdk-web.html)
 
 ### 范例工程
 
@@ -226,7 +226,7 @@ depsync
 注：**如果在 CMake 编译过程中遇到报错，可以尝试更新 CMake 命令行工具到最新的版本然后重新编译。**
 另外，由于团队日常主要都在 macOS 平台上进行开发，Windows
 平台偶尔可能会出现编译不通过的情况，如果遇到阻塞的问题欢迎通过提交 [issue](https://github.com/Tencent/libpag/issues/new/choose)
-或 [官方论坛](https://bbs.pag.art/) 跟我们反馈。
+或 [官方论坛](https://bbs.pag.art/)跟我们反馈。
 
 ## 支持我们
 
