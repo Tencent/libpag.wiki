@@ -2,10 +2,10 @@
 
 ## SDK快速接入
 
-* <font size=16 >[移动端接入指南][mobile-guide]</font>
-* <font size=16 >[桌面端接入指南][desktop-guide]</font>
+* <font size=36 >[移动端接入指南][mobile-guide]</font>
+* <font size=26 >[桌面端接入指南][desktop-guide]</font>
 * <font size=16 >[Web 端接入指南][web-guide]</font>
-* <font size=16 >[小程序端接入指南][miniprogram-guide]</font>
+* <font size=6 >[小程序端接入指南][miniprogram-guide]</font>
 
 ## 使用进阶
 * ### Web
@@ -17,9 +17,9 @@
     * #### [自适应][web-adaptive]
 
 ## API 参考
-* #### [iOS API 文档][ios-api]
-* #### [Android API 文档][android-api]
-* #### [Web API 文档][web-api]
+* ##### [iOS API 文档][ios-api] 
+* ##### [Android API 文档][android-api]
+* ##### [Web API 文档][web-api]
 
 ## 文件格式
 * #### [PAG 文件格式规范][pag-spec]
