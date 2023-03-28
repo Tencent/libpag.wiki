@@ -2,10 +2,10 @@
 
 ## SDK快速接入
 
-> * ### [移动端接入指南][mobile-guide]
-> * ### [桌面端接入指南][desktop-guide]
-> * ### [Web 端接入指南][web-guide]
-> * ### [小程序端接入指南][miniprogram-guide]
+* ### [移动端接入指南][mobile-guide]
+* ### [桌面端接入指南][desktop-guide]
+* ### [Web 端接入指南][web-guide]
+* ### [小程序端接入指南][miniprogram-guide]
 
 ## 使用进阶
 *  ### Web
