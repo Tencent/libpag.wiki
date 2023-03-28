@@ -8,7 +8,7 @@
  * ### [小程序端接入指南][miniprogram-guide]
 
 ## 使用进阶
-*  Web
+*  ### Web
     * ### [平台特性][platform-features]
     * ### [安装][install]
     * ### [加载 PAG 文件][load-pagfile]
