@@ -8,6 +8,13 @@
 * [小程序端接入指南][miniprogram-guide]  
 
 ## 使用进阶
+*  ### 移动端
+    * [PAGImageView][pag-image-view]
+    * [视频素材替换占位图][movie]
+    * [使用有声素材][audio]
+    * [使用加密素材][encrypted-file]
+    * [视频导出][export]
+    * [SDK鉴权][authorization]
 *  ### Web
     * [平台特性][platform-features]
     * [安装][install]
@@ -38,6 +45,13 @@
 [desktop-guide]: 桌面端接入指南
 [web-guide]: Web端接入指南
 [miniprogram-guide]: 小程序端接入指南
+
+[pag-image-view]: PAGImageView
+[movie]: 视频素材替换占位图
+[audio]: 使用有声素材
+[encrypted-file]: 使用加密素材
+[export]: 导出视频
+[authorization]: SDK鉴权
 
 [platform-features]: 平台特性
 [install]: 安装
