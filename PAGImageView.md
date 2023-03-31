@@ -99,8 +99,8 @@ public void onBindViewHolder(ViewHolder viewHolder, final int position) {
 ```
 #### iOS
 
-#define WIDTH  100
 ```
+#define WIDTH  100
 @interface PAGCell : UITableViewCell
 @property (nonatomic,strong) PAGImageView* pagImageView;
 @property (nonatomic,strong) NSString* filePath;
