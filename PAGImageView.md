@@ -64,6 +64,14 @@ void fireImageView(int id, String path) {
 }
 ```
 #### iOS
+```
+PAGImageView* pagImageView = [[PAGImageView alloc] initWithFrame:CGRectMake(x, y, w, h)];
+[pagImageView setPath:[[NSBundle mainBundle] pathForResource:pagPath];
+[pagImageView setCacheAllFramesInMemory:NO];
+[pagImageView setRepeatCount:-1];
+[pagImageView play];
+
+```
 
 ### ListView中使用
 
@@ -90,6 +98,34 @@ public void onBindViewHolder(ViewHolder viewHolder, final int position) {
 }
 ```
 #### iOS
+
+#define WIDTH  100
+```
+@interface PAGCell : UITableViewCell
+@property (nonatomic,strong) PAGImageView* pagImageView;
+@property (nonatomic,strong) NSString* filePath;
+@end
+
+@implementation PAGCell
+
+- (instancetype)initWithStyle:(UITableViewCellStyle)style reuseIdentifier:(NSString *)reuseIdentifier {
+  if (self = [super initWithStyle:style reuseIdentifier:reuseIdentifier]) {
+  self.pagImageView = [[PAGImageView alloc] initWithFrame:CGRectMake(20, 0, WIDTH, WIDTH)];
+  [self.contentView addSubview:self.pagImageView];
+  }
+  return self;
+ }
+
+- (void)setFilePath:(NSString *)filePath {
+  if ([filePath length] > 0) {
+  [self.pagImageView setPath:filePath];
+  [self.pagImageView setCacheAllFramesInMemory:NO];
+  [self.pagImageView setRepeatCount:-1];
+  [self.pagImageView play];
+  }
+ }
+@end
+```
 
 ### 其他配置
 
