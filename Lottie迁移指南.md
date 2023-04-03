@@ -4,7 +4,7 @@
 
 目前，PAG 迁移文档还在不断的迭代，欢迎大家随时查看。如果使用过程中有什么问题，可以直接[<font color=blue>提交issue</font>](https://github.com/Tencent/libpag/issues/new/choose)。我们会将问题转给相应的接口人。
 
-### 通用迁移指南
+## 通用迁移指南
 
 #### PAGViewer 和 AE 插件安装方法
 
@@ -15,7 +15,7 @@
 PAGViewer 快捷键说明 [<font color=blue>文章地址</font>](https://pag.art/docs/hot-key.html)
 
 
-### 设计师迁移指南
+## 设计师迁移指南
 
 #### PAG 支持的 AE 效果
 
@@ -53,7 +53,7 @@ PAG 插件配置面板 [<font color=blue>文章地址</font>](https://pag.art/do
 
 
 
-### 运营迁移指南
+## 运营迁移指南
 
 #### 素材迁移 
 
@@ -65,7 +65,7 @@ PAG 插件配置面板 [<font color=blue>文章地址</font>](https://pag.art/do
 
 
 
-### 开发者迁移指南
+## 开发者迁移指南
 
 #### PAG 快速接入
 
