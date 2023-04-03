@@ -33,13 +33,13 @@ PAGImageView 适用于 UI 列表 或一个页面中含有多个小尺寸 View �
 
 ## 具体用法
 
-### 普通View中使用
+### 普通 View 中使用
 
 #### Android
 
-MultiplePAGImageViewActivity的这个例子演示了在xml中作为普通View的使用场景。
+MultiplePAGImageViewActivity 的这个例子演示了在 xml 中作为普通 View 的使用场景。
 
-像普通View一样在xml中声明
+像普通 View 一样在 xml 中声明
 
 ```xml
 <org.libpag.PAGImageView
@@ -49,7 +49,7 @@ MultiplePAGImageViewActivity的这个例子演示了在xml中作为普通View的
         android:layout_weight="1" />
 ```
 
-在代码中给PAGImageView设置相应参数
+在代码中给 PAGImageView 设置相应参数
 
 ```java
 void fireImageView(int id, String path) {
@@ -73,12 +73,12 @@ PAGImageView* pagImageView = [[PAGImageView alloc] initWithFrame:CGRectMake(x, y
 
 ```
 
-### ListView中使用
+### ListView 中使用
 
 #### Android
-PAGImageViewListActivity的这个例子演示了在ListView/GridView中的使用场景
+PAGImageViewListActivity 的这个例子演示了在 ListView/GridView 中的使用场景
 
-在List的item中像普通view一样去申明
+在 List 的 item 中像普通 view 一样去申明
 
 ```xml
 <org.libpag.PAGImageView
@@ -87,7 +87,7 @@ PAGImageViewListActivity的这个例子演示了在ListView/GridView中的使用
     android:layout_height="match_parent"/>
 ```
 
-在RecyclerView.Adapter中初始化并播放View
+在RecyclerView.Adapter 中初始化并播放 View
 
 ```java
 @Override
@@ -133,7 +133,7 @@ public void onBindViewHolder(ViewHolder viewHolder, final int position) {
 
 PAGImageView默认是会开启磁盘缓存的，但是对于内存缓存考虑内存限制，默认是关闭的。
 
-如果需要开启可以调用Api去打开
+如果需要开启可以调用 API 去打开
 
 ```java
 // Android
@@ -146,9 +146,9 @@ public void setCacheAllFramesInMemory(boolean enable);
 
 #### renderScale
 
-对于低端机型可能性能有限制，不太需要绘制太高清晰度时，可以去考虑设置renderScale，这里可以同时降低CPU和内存占用。
+对于低端机型可能性能有限制，不太需要绘制太高清晰度时，可以去考虑设置 renderScale，这里可以同时降低 CPU 和内存占用。
 
-在渲染或者缓存但是时候，输出尺寸会叠加上这个比率，比如原始尺寸100*100，但是设置了0.5的renderScale，那尺寸就会变成50**50.
+在渲染或者缓存但是时候，输出尺寸会叠加上这个比率，比如原始尺寸 100*100，但是设置了 0.5 的 renderScale，那尺寸就会变成 50**50.
 
 ```java
 // Android
@@ -159,7 +159,7 @@ public void setRenderScale(float renderScale);
 
 #### maxDisk
 
-对于缓存到磁盘的文件，当时间久的时候，可能会慢慢增加，我们增加了一个设置maxDisk的接口。
+对于缓存到磁盘的文件，当时间久的时候，可能会慢慢增加，我们增加了一个设置 maxDisk 的接口。
 
 当每次缓存达到这个阈值的时候，我们会按文件的使用时间排序，一次性删除40%的缓存文件。
 
@@ -172,12 +172,12 @@ public static void SetMaxDiskCache(long maxDiskCache);
 
 #### 资源设置
 
-我们有两种设置资源的方式，setPath和setComposition。
+我们有两种设置资源的方式，setPath 和 setComposition。
 
-这里如果不需要修改原始PAG文件的时候，**我们强烈推荐使用setPath来送入数据**。
+这里如果不需要修改原始 PAG 文件的时候，**我们强烈推荐使用 setPath 来送入数据**。
 
-通过setPath方式来设置资源的，我们仅仅在第一次第一遍绘制的时候需要GPU和PAG相关的资源，用完以后马上就会释放。这种情况可以带来比较显著的内存优化。
+通过 setPath 方式来设置资源的，我们仅仅在第一次第一遍绘制的时候需要 GPU 和 PAG 相关的资源，用完以后马上就会释放。这种情况可以带来比较显著的内存优化。
 
-当通过setComposition设置资源的时候，当Composition对象不是直接通过PAFile.load生成的，或者Composition对象有任何修改的时候。 在PAGImageView detach的时候，我们会自动清理掉磁盘缓存。
+当通过 setComposition 设置资源的时候，当 Composition 对象不是直接通过 PAFile.load 生成的，或者 Composition 对象有任何修改的时候。 在 PAGImageView detach 的时候，我们会自动清理掉磁盘缓存。
 
-比如PAGImageView对应的PAG，每次都是仅仅修改某个图层的文字，哪怕每次都是一样的文字，这种情况也不会做跨越View生命周期的磁盘缓存。因为我们无法把这些修改用唯一固定的key做映射，所以我们在View detach的时候会做磁盘清理
+比如 PAGImageView 对应的 PAG，每次都是仅仅修改某个图层的文字，哪怕每次都是一样的文字，这种情况也不会做跨越View生命周期的磁盘缓存。因为我们无法把这些修改用唯一固定的 key 做映射，所以我们在 View detach 的时候会做磁盘清理
