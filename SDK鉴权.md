@@ -21,7 +21,7 @@ SDK 提供了两个鉴权接口，支持使用方传入 license 本地文件路�
 注意：虽然鉴权需要使用方提供本地路径，但是 License 文件最好通过下发的形式进行维护，防止用户一直使用老版本的 APP 导致 License 过期。
 ```
 
-如果您担心 License 维护管理与更新出差池，导致出现问题，或者不想维护管理 License，PAG 企业版也提供[企业高级版](https:://h5.testsite.woa.com/feature.html)，具体请联系官方企业微信。
+如果您担心 License 维护管理与更新出差池，导致出现问题，或者不想维护管理 License，PAG 企业版也提供[企业高级版](https:://pag.art/feature.html)，具体请联系官方企业微信。
 使用企业高级版，则无需调用任何接口，SDK 内部会自动鉴权。
 
 
