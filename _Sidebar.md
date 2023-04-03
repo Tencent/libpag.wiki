@@ -9,7 +9,7 @@
 
 ## 使用进阶
 *  ### 移动端
-    * [PAGImageView][pag-image-view]
+    * [UI列表场景][pag-image-view]
     * [视频素材替换占位图][movie]
     * [使用有声素材][audio]
     * [使用加密素材][encrypted-file]
