@@ -46,7 +46,7 @@
 [web-guide]: Web端接入指南
 [miniprogram-guide]: 小程序端接入指南
 
-[pag-image-view]: PAGImageView
+[pag-image-view]: UI列表场景
 [movie]: 视频素材替换占位图
 [audio]: 使用有声素材
 [encrypted-file]: 使用加密素材
