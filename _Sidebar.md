@@ -9,7 +9,7 @@
 
 ## 使用进阶
 *  ### 移动端
-    * [UI 列表场景][pag-image-view]
+    * [UI场景及列表播放优化][pag-image-view]
     * [视频素材替换占位图][movie]
     * [使用有声素材][audio]
     * [使用加密素材][encrypted-file]
@@ -46,7 +46,7 @@
 [web-guide]: Web端接入指南
 [miniprogram-guide]: 小程序端接入指南
 
-[pag-image-view]: UI列表场景
+[pag-image-view]: UI场景及列表播放优化
 [movie]: 视频素材替换占位图
 [audio]: 使用有声素材
 [encrypted-file]: 使用加密素材
