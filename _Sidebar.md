@@ -13,7 +13,7 @@
     * [视频素材替换占位图][movie]
     * [使用有声素材][audio]
     * [使用加密素材][encrypted-file]
-    * [视频导出][export]
+    * [视频导出文件][export]
     * [SDK 鉴权][authorization]
 *  ### Web
     * [平台特性][platform-features]
@@ -50,7 +50,7 @@
 [movie]: 视频素材替换占位图
 [audio]: 使用有声素材
 [encrypted-file]: 使用加密素材
-[export]: 导出视频
+[export]: 导出视频文件
 [authorization]: SDK鉴权
 
 [platform-features]: 平台特性
