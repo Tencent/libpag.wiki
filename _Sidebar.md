@@ -65,10 +65,10 @@
 [android-api]:https://pag.art/apis/android/index.html
 [web-api]:https://pag.art/apis/web/index.html
 
-[pag-spec]: https://pag.art/docs/pag-spec.html
+[pag-spec]: https://pag.art/file/pag_codec_V1.1.2.pdf
 
 [lottie-migration]:Lottie迁移指南
 [animation-convertor]:素材迁移说明
 [SDK-migration]:PAG_SDK_迁移指南
 
-[pag-share-livevideostack]: https://pag.art/docs/pag-share-livevideostack.html
+[pag-share-livevideostack]: https://pag.art/file/live_video_stack.pdf
