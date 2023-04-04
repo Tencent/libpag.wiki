@@ -36,7 +36,8 @@
 * [素材迁移说明][animation-convertor]
 * [PAG SDK 迁移指南][SDK-migration]
 
-
+## 行业分享
+* [2022 音视频技术大会][pag-share-livevideostack]
 
 
 [Home]:Home
@@ -69,3 +70,5 @@
 [lottie-migration]:Lottie迁移指南
 [animation-convertor]:素材迁移说明
 [SDK-migration]:PAG_SDK_迁移指南
+
+[pag-share-livevideostack]: https://pag.art/docs/pag-share-livevideostack.html
