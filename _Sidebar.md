@@ -23,6 +23,12 @@
     * [兼容性问题][web-compatibility]
     * [自适应][web-adaptive]
 
+## 技术文档
+* [编辑架构演进][pag-depth-1]
+* [AE全特性支持][pag-depth-2]
+* [高效动效文件][pag-depth-3]
+* [整合视频渲染][pag-depth-4]
+
 ## API 参考
 * [iOS API 文档][ios-api] 
 * [Android API 文档][android-api]
@@ -60,6 +66,11 @@
 [web-play]:播放动效
 [web-compatibility]:兼容性问题
 [web-adaptive]:自适应
+
+[pag-depth-1]:编辑架构演进
+[pag-depth-2]:AE全特性支持
+[pag-depth-3]:高效动效文件
+[pag-depth-4]:整合视频渲染
 
 [ios-api]:https://pag.art/docs/apis-ios.html
 [android-api]:https://pag.art/docs/apis-android.html
