@@ -24,7 +24,7 @@
     * [自适应][web-adaptive]
 
 ## 技术文档
-* [编辑架构演进][pag-depth-1]
+* [渲染架构演进][pag-depth-1]
 * [AE 全特性支持][pag-depth-2]
 * [高效动效文件][pag-depth-3]
 * [整合视频渲染][pag-depth-4]
@@ -67,7 +67,7 @@
 [web-compatibility]:兼容性问题
 [web-adaptive]:自适应
 
-[pag-depth-1]:编辑架构演进
+[pag-depth-1]:渲染架构演进
 [pag-depth-2]:AE全特性支持
 [pag-depth-3]:高效动效文件
 [pag-depth-4]:整合视频渲染
