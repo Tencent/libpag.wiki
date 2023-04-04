@@ -37,7 +37,7 @@
 * [PAG SDK 迁移指南][SDK-migration]
 
 ## 行业分享
-* [2022 音视频技术大会][pag-share-livevideostack]
+* [2022 LiveVideoStack 音视频技术大会][pag-share-livevideostack]
 
 
 [Home]:Home
