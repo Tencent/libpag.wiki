@@ -61,9 +61,9 @@
 [web-compatibility]:兼容性问题
 [web-adaptive]:自适应
 
-[ios-api]:https://pag.art/docs/apis-ios.html
-[android-api]:https://pag.art/docs/apis-android.html
-[web-api]:https://pag.art/docs/apis-web.html
+[ios-api]:https://pag.art/apis/ios/index.html
+[android-api]:https://pag.art/apis/android/index.html
+[web-api]:https://pag.art/apis/web/index.html
 
 [pag-spec]: https://pag.art/docs/pag-spec.html
 
