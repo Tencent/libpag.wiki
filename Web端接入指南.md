@@ -33,6 +33,7 @@ PAG Web 端，由 libpag.js + libpag.wasm 文件组成。
   };
 </script>
 ```
+PS: 全局只需要实例化一个 PAG 对象
 
 ### 浏览器兼容性
 
