@@ -22,6 +22,7 @@
     * [播放动效][web-play]
     * [兼容性问题][web-compatibility]
     * [自适应][web-adaptive]
+    * [WebWorker][WebWorker]
 
 ## API 参考
 * [iOS API 文档][ios-api] 
@@ -60,6 +61,7 @@
 [web-play]:播放动效
 [web-compatibility]:兼容性问题
 [web-adaptive]:自适应
+[WebWorker]:WebWorker-版本
 
 [ios-api]:https://pag.art/apis/ios/index.html
 [android-api]:https://pag.art/apis/android/index.html
