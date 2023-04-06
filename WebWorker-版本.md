@@ -2,7 +2,7 @@
 
 **兼容性：仅支持 Chrome 69+ 浏览器**
 
-为满足同屏播放多个 PAG 动效的复杂场景，与避免 PAG 进行渲染时阻塞主线程。  
+为满足同屏播放多个 PAG 动效的复杂场景，与避免 PAG 进行渲染时阻塞主线程。   
 从 libpag@4.2 + 版本开始，libpag.js 允许在 WebWorker 中运行，并且打包产物中新增 libpag.worker.js 为 WebWorker版本主线程入口。
 
 ## 入口
