@@ -9,7 +9,7 @@
 
 ### 使用流程
 ##### 1、获取许可
-参考 [购买方式](https://cloud.tencent.com/document/product/1641/80237) 选择购买 SDK，并获取正式版 License 使用授权（有效期1年至到期次日00时00分00秒为止）。
+进入 [PAG企业版购买咨询](https://cloud.tencent.com/apply/p/4swly9gkamg) 联系我们购买 SDK，并获取正式版 License 使用授权（有效期1年至到期次日00时00分00秒为止）。
 
 购买成功后会提供 License 文件、Key 和 AppID。通过 License 文件、Key 和 AppID 使用 SDK 可以鉴权验证。
 
@@ -21,7 +21,7 @@ SDK 提供了两个鉴权接口，支持使用方传入 license 本地文件路�
 注意：虽然鉴权需要使用方提供本地路径，但是 License 文件最好通过下发的形式进行维护，防止用户一直使用老版本的 APP 导致 License 过期。
 ```
 
-如果您担心 License 维护管理与更新出差池，导致出现问题，或者不想维护管理 License，PAG 企业版也提供[企业高级版](https:://www.pag.art/feature.html)，具体请联系官方企业微信。
+如果您担心 License 维护管理与更新出差池，导致出现问题，或者不想维护管理 License，PAG 企业版也提供企业高级版，进入 [PAG企业版购买咨询](https://cloud.tencent.com/apply/p/4swly9gkamg) 联系我们购买高级版 SDK。
 使用企业高级版，则无需调用任何接口，SDK 内部会自动鉴权。
 
 
