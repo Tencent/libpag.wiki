@@ -1,3 +1,4 @@
+# 移动端接入指南
 ## 个人信息保护规则
 SDK的接入和使用请遵守 [<font color=blue>PAG SDK个人信息保护规则</font>](https://privacy.qq.com/document/preview/01e79d0cc7a2427ba774b88c6beff0fd)
 
