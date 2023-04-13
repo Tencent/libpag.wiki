@@ -42,8 +42,6 @@
 
 
 [Home]:Home
-
-[mobile-guide]: 移动端接入指南
 [desktop-guide]: 桌面端接入指南
 [web-guide]: Web端接入指南
 [miniprogram-guide]: 小程序端接入指南
