@@ -1,3 +1,4 @@
+# 占位图替换视频
 
 包含 Movie 功能的 PAG 企业版（包名带有 movie 后缀）通过视频素材可以构建 PAGMovie。PAGMovie 继承自 PAGImage，可以直接替换 PAGImageLayer 的占位图。在替换后，PAGView、PAGPlayer 和 PAGAudioPlayer 都会自动更新内部的数据，无需其他操作即可呈现。
 

@@ -1,3 +1,4 @@
+# 使用 Web SDK
 
 在介绍使用方式之前，需要先说明一下，libpag SDK 的运行需要依赖于 libpag.js 和 libpag.wasm 文件。可以简单的理解为 libpag.js 是代理层，libpag.wasm 是核心层。
 

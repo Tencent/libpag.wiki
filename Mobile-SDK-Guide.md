@@ -1,8 +1,8 @@
 # 移动端接入指南
-## 个人信息保护规则
+### 个人信息保护规则
 SDK的接入和使用请遵守 [<font color=blue>PAG SDK个人信息保护规则</font>](https://privacy.qq.com/document/preview/01e79d0cc7a2427ba774b88c6beff0fd)
 
-## SDK 获取
+### SDK 获取
 最新 SDK：[<font color=blue>SDK下载页面</font>](https://github.com/tencent/libpag/releases)<br/>
 
 其中企业版 SDK 包含 enterprise 字样，而社区版不包含该字样。<br/>
@@ -22,7 +22,7 @@ SDK的接入和使用请遵守 [<font color=blue>PAG SDK个人信息保护规则
  - Android 端 SDK 为 aar 文件，支持 armeabi、armv7a、arm64
  - iOS 端 SDK 为 framework 文件，提供动态库完整版本（arm64、模拟器 x84_64/arm 64）
 
-## Android端接入
+### Android端接入
 
 #### 基本要求
 + **支持android 4.4及以上系统**
@@ -122,7 +122,7 @@ noffavc版本：
 配置完以后，sync 一下，再编译。<br/><br/>
 
 
-## iOS端接入
+### iOS端接入
 
 #### 基本要求<br/>
 
@@ -157,7 +157,7 @@ noffavc版本：
 **注意：** 最新SDK版本请参考：[<font color=blue>SDK下载页面</font>](https://github.com/tencent/libpag/releases)<br/>
 
 
-## DEMO下载
+### DEMO下载
 
 **企业版 iOS DEMO 下载:**
 
@@ -180,7 +180,7 @@ noffavc版本：
 [<font color=blue>https://github.com/libpag/pag-flutter.git</font>](https://github.com/libpag/pag-flutter.git)
 
 
-## 测试素材
+### 测试素材
 PAG动效测试素材下载：[<font color=blue> pag_files.zip </font>](https://pag.art/file/pag_files.zip) 
 
 接入使用过程若遇到问题请[<font color=blue>提交issue</font>](https://github.com/Tencent/libpag/issues/new/choose)<br/>
