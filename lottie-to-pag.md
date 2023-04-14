@@ -19,7 +19,7 @@ PAGViewer 快捷键说明 [<font color=blue>文章地址</font>](https://pag.art
 
 #### PAG 支持的 AE 效果
 
-AE 功能支持列表 [<font color=blue>文章地址</font>](https://pag.art/docs/ae-support.html)
+AE 功能支持列表 [<font color=blue>文章地址</font>](https://pag.art/feature.html#ae)
 
 #### PAG 素材在 AE 中的导出方法
 
@@ -57,7 +57,7 @@ PAG 插件配置面板 [<font color=blue>文章地址</font>](https://pag.art/do
 
 #### 素材迁移 
 
-素材迁移说明 [<font color=blue>文章地址</font>](https://github.com/Tencent/libpag/wiki/%E7%B4%A0%E6%9D%90%E8%BF%81%E7%A7%BB%E8%AF%B4%E6%98%8E)
+素材迁移说明 [<font color=blue>文章地址</font>](https://github.com/Tencent/libpag/wiki/animation-convert)
 
 #### 导出 APNG/图片序列帧
 
@@ -69,12 +69,12 @@ PAG 插件配置面板 [<font color=blue>文章地址</font>](https://pag.art/do
 
 #### PAG 快速接入
 
-接入 SDK [<font color=blue>文章地址</font>](https://github.com/Tencent/libpag/wiki/iOS_API_%E6%96%87%E6%A1%A3)
+接入 SDK [<font color=blue>文章地址</font>](https://github.com/Tencent/libpag/wiki/mobile-sdk-guide)
 
 
 #### Lottie 迁移说明
 
-Lottie 迁移 PAG SDK 说明文档  [<font color=blue>文章地址</font>](https://github.com/Tencent/libpag/wiki/Lottie%E8%BF%81%E7%A7%BB%E6%8C%87%E5%8D%97)
+Lottie 迁移 PAG SDK 说明文档  [<font color=blue>文章地址</font>](https://github.com/Tencent/libpag/wiki/lottie-to-pag)
 
 #### SDK 高级使用指南
 
@@ -84,7 +84,7 @@ Lottie 迁移 PAG SDK 说明文档  [<font color=blue>文章地址</font>](https
 
 ##### API
 
-API 参考 [<font color=blue>文章地址</font>](https://github.com/Tencent/libpag/wiki/iOS_API_%E6%96%87%E6%A1%A3)
+API 参考 [<font color=blue>文章地址</font>](https://github.com/Tencent/libpag/wiki)
 
 #### PAGViewer 使用方法
 

@@ -16,7 +16,7 @@ SDK的接入和使用请遵守 [<font color=blue>PAG SDK个人信息保护规则
 - noffavc。后缀为noffavc，不包含 Movie 模块和多字节 emoji 能力、内部不包含软件解码器，支持解码器外部注入。iOS由于硬件解码器效果优异，基础版本已经不包含ffavc，因此不需要单独提供noffavc版本。
 - movie。后缀为movie，包含音频播放、素材加密、占位图一键替换视频、导出视频文件和 3D 图层以及多字节 emoji 的能力。
 
-和社区版本不同的是，企业版本的接入需要 [<font color=blue>SDK鉴权</font>](https://github.com/Tencent/libpag/wiki/SDK%E9%89%B4%E6%9D%83)
+和社区版本不同的是，企业版本的接入需要 [<font color=blue>SDK鉴权</font>](https://github.com/Tencent/libpag/wiki/sdk-authorization)
 
 #### 平台说明：
  - Android 端 SDK 为 aar 文件，支持 armeabi、armv7a、arm64

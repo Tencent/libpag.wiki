@@ -45,7 +45,7 @@ PS: 全局只需要实例化一个 PAG 对象
 
 更多版本的兼容工作正在进行中
 
-**以上的兼容表仅代表可以运行的兼容性。对于有移动端接入需要的用户，需要阅读一下这篇[兼容性情况](/docs/web-sdk/compatibility.html)的文章**
+**以上的兼容表仅代表可以运行的兼容性。对于有移动端接入需要的用户，需要阅读一下这篇 [兼容性情况](https://github.com/Tencent/libpag/wiki/web-compatibility) 的文章**
 
 ### More
 
