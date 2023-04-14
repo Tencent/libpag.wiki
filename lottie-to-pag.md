@@ -84,7 +84,7 @@ Lottie 迁移 PAG SDK 说明文档  [<font color=blue>文章地址</font>](https
 
 ##### API
 
-API 参考 [<font color=blue>文章地址</font>](https://github.com/Tencent/libpag/wiki)
+API 参考 [<font color=blue>文章地址</font>](https://github.com/Tencent/libpag/wiki#api-%E6%89%8B%E5%86%8C)
 
 #### PAGViewer 使用方法
 

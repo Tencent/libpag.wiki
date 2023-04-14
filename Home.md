@@ -65,13 +65,13 @@ PAG 方案目前已经接入了腾讯系 40 余款应用，包括微信，手机
 源码根据自己的实际需求调整参数进行编译。移动端最新的release库可以在 [这里](https://github.com/Tencent/libpag/releases)
 下载。
 
-[移动端接入指南](https://github.com/Tencent/libpag/wiki/%E7%A7%BB%E5%8A%A8%E7%AB%AF%E6%8E%A5%E5%85%A5%E6%8C%87%E5%8D%97)
+[移动端接入指南](https://github.com/Tencent/libpag/wiki/mobile-sdk-guide)
 
-[桌面端接入指南](https://github.com/Tencent/libpag/wiki/%E6%A1%8C%E9%9D%A2%E7%AB%AF%E6%8E%A5%E5%85%A5%E6%8C%87%E5%8D%97)
+[桌面端接入指南](https://github.com/Tencent/libpag/wiki/desktop-sdk-guide)
 
-[Web 端接入指南](https://github.com/Tencent/libpag/wiki/Web%E7%AB%AF%E6%8E%A5%E5%85%A5%E6%8C%87%E5%8D%97)
+[Web 端接入指南](https://github.com/Tencent/libpag/wiki/web-sdk-guide)
 
-[小程序端接入指南](https://github.com/Tencent/libpag/wiki/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%AB%AF%E6%8E%A5%E5%85%A5%E6%8C%87%E5%8D%97)
+[小程序端接入指南](https://github.com/Tencent/libpag/wiki/miniprogram-sdk-guide)
 
 ### 范例工程
 
