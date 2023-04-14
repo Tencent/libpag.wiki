@@ -78,10 +78,6 @@ Lottie 迁移 PAG SDK 说明文档  [<font color=blue>文章地址</font>](https
 
 #### SDK 高级使用指南
 
-##### 自定义软解
-
-注入视频软件解码器 [<font color=blue>文章地址</font>](https://pag.art/docs/plugin-decoder.html)
-
 ##### API
 
 API 参考 [<font color=blue>文章地址</font>](https://github.com/Tencent/libpag/wiki#api-%E6%89%8B%E5%86%8C)
