@@ -1,7 +1,6 @@
 ## [首页](Home)
 
-## SDK快速接入
-
+## SDK 接入
 * [移动端接入指南](mobile-sdk-guide)
 * [桌面端接入指南](desktop-sdk-guide)  
 * [web 端接入指南](web-sdk-guide)  
@@ -28,6 +27,11 @@
 * [iOS API 文档](https://pag.art/apis/ios/index.html)
 * [Android API 文档](https://pag.art/apis/android/index.html)
 * [Web API 文档](https://pag.art/apis/web/index.html)
+
+## 相关工具
+* [安装 PAGViewer](https://pag.art/docs/install.html)
+* [安装 AE 导出插件](https://pag.art/docs/install-PAGExporter.html)
+* [导出 PAG 文件](https://pag.art/docs/pag-export.html)
 
 ## 文件格式
 * [PAG 文件格式规范](https://pag.art/file/pag_codec_V1.1.2.pdf)
