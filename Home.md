@@ -87,6 +87,11 @@ PAG 方案目前已经接入了腾讯系 40 余款应用，包括微信，手机
 - [Android API 参考](https://pag.art/api.html#/apis/android/org/libpag/package-summary.html)
 - [Web API 参考](https://pag.art/api.html#/apis/web/)
 
+## 相关工具
+* [安装 PAGViewer](https://pag.art/docs/install.html)
+* [安装 AE 导出插件](https://pag.art/docs/install-PAGExporter.html)
+* [导出 PAG 文件](https://pag.art/docs/pag-export.html)
+
 ## 开发指南
 
 **如果您希望参与到 libpag 项目的源码开发中，请务必严格按照以下步骤先配置完开发环境再进行开发和调试。**
